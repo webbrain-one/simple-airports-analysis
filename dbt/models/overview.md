@@ -21,7 +21,7 @@ T [x] │   └── base_arrivals__malaysia
 T [x] │   ├── fct_airports__malaysia_distances_km
 T [x] │   └── fct_arrivals__malaysia_summary
       └── staging
-V [ ]     └── stg_airports__malaysia_distances
+V [x]     └── stg_airports__malaysia_distances
 ```
 #### Descriptions
 Documentation (`D`):

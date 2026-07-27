@@ -1,0 +1,19 @@
+version: 2
+
+models:
+  - name: stg_airports__malaysia_distances
+    description: |
+      Staging table that calculates the distance between all pairs of Malaysian airports.
+      It transforms the data into a long format (a_name, b_name, distance_km) which is
+      subsequently used by the core distance matrix table.
+
+    columns:
+      - name: a_name
+        description: "Name of the origin airport."
+        tests: [not_null]
+      - name: b_name
+        description: "Name of the destination airport (underscored)."
+        tests: [not_null]
+      - name: distance_km
+        description: "The calculated distance between airport A and airport B in kilometers."
+        tests: [not_null]
